@@ -1,0 +1,237 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#0f172a);
+    color:white;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+header h1{
+    font-size:3.5rem;
+    letter-spacing:2px;
+    background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+    color:#cbd5e1;
+}
+
+/* Navigation */
+nav{
+    margin-top:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Sections */
+section{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+
+section:hover{
+    transform:translateY(-5px);
+    transition:0.4s;
+}
+
+h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+/* Profile Image */
+img{
+    display:block;
+    margin:20px auto;
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid #38bdf8;
+    box-shadow:0 0 30px rgba(56,189,248,0.6);
+}
+
+/* Skills */
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:25px;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.3);
+}
+
+.skill-card h3{
+    margin-bottom:10px;
+    font-size:24px;
+}
+
+.skill-card p{
+    margin-bottom:15px;
+    color:#cbd5e1;
+}
+
+.certificate-btn{
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(135deg,#0ea5e9,#7c3aed);
+    transition:0.3s;
+}
+
+.certificate-btn:hover{
+    transform:scale(1.05);
+}
+
+.learning-badge{
+    background:#f59e0b;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+/* Project Cards */
+.tech{
+    display:inline-block;
+    padding:6px 12px;
+    margin:5px;
+    border-radius:20px;
+    background:#0ea5e9;
+    color:white;
+    font-size:12px;
+    font-weight:600;
+}
+
+.learning-badge{
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:20px;
+    background:#f59e0b;
+    color:white;
+    font-weight:bold;
+}
+
+/* Links */
+a{
+    color:#38bdf8;
+}
+
+a:hover{
+    color:#a855f7;
+}
+
+/* Buttons */
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+    background:rgba(255,255,255,0.05);
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.3rem;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    img{
+        width:160px;
+        height:160px;
+    }
+
+    section{
+        width:95%;
+    }
+}
