@@ -1,253 +1,626 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <title>Aswin Kumar Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Aswin Kumar - MERN Stack Developer Portfolio. Custom minimalist design with typewriter animation, marquee client list, and chatbot.">
+  <title>Aswin Kumar | Full-Stack MERN Developer</title>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aswinkumar.dev/">
+  <meta property="og:title" content="Aswin Kumar | Full-Stack MERN Developer">
+  <meta property="og:description"
+    content="Aswin Kumar - MERN Stack Developer Portfolio. Custom minimalist design with typewriter animation, marquee client list, and chatbot.">
+  <meta property="og:image" content="aswin-profile-optimized.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://aswinkumar.dev/">
+  <meta property="twitter:title" content="Aswin Kumar | Full-Stack MERN Developer">
+  <meta property="twitter:description"
+    content="Aswin Kumar - MERN Stack Developer Portfolio. Custom minimalist design with typewriter animation, marquee client list, and chatbot.">
+  <meta property="twitter:image" content="aswin-profile-optimized.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- Performance Preconnects -->
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Typography -->
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=15">
 </head>
+
 <body>
-    <link rel="stylesheet" href="style.css">
 
-    <!-- Header Section -->
-    <header>
-        <h1>ASWIN KUMAR</h1>
-        <p>MERN Stack Developer | Student</p>
-
-        <nav>
-            <a href="#about">About</a> |
-            <a href="#skills">Skills</a> |
-            <a href="#projects">Projects</a> |
-            <a href="#contact">Contact</a>
+  <!-- Navigation -->
+  <header class="main-header">
+    <div class="header-inner">
+      <a href="#" class="brand-logo">ASWIN KUMAR M</a>
+      <div class="header-right">
+        <nav class="nav-menu" aria-label="Primary">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#certifications" class="nav-link">Certifications</a>
         </nav>
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle dark mode">🌙</button>
+        <a href="#contact" class="btn-contact">Contact</a>
+        <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-        <hr>
-    </header>
+  <main class="page-container">
+
+    <!-- Hero / Intro Section -->
+    <div class="hero-viewport">
+      <section class="hero-section" aria-labelledby="hero-headline">
+        <div class="hero-layout">
+          <!-- Portrait Frame -->
+          <div class="portrait-wrap">
+            <div class="portrait-frame">
+              <img src="aswin-profile-optimized.jpg" alt="Aswin Kumar" class="portrait-image">
+            </div>
+          </div>
+          <!-- Hero Copy -->
+          <div class="hero-copy">
+            <p class="roles-tag" aria-label="Roles" aria-live="polite">
+              <span class="typewriter" id="typewriter-text"></span>
+            </p>
+            <h1 id="hero-headline" class="hero-headline">
+              <span class="headline-line muted">Engineering standout solutions</span>
+              <span class="headline-line dark">into intuitive web experiences</span>
+            </h1>
+            <p class="hero-description">Full-stack applications engineered to solve practical problems for society.</p>
+            
+            <div class="hero-buttons">
+              <a href="#work" class="btn-hero-work">View My Work</a>
+              <a href="https://drive.google.com/file/d/1XzMmhK_SIVY_JrGT9PGHsUsRlKgNBof-/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-hero-resume">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 256 256" class="resume-btn-icon">
+                  <path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,8.49a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V40a8,8,0,0,0-16,0v84.69L93.66,101.17a8,8,0,0,0-11.32,11.32Z"/>
+                </svg>
+                Download Resume
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/Aswin800" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/aswinkumar1701" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </a>
+              <a href="mailto:aswinkumar170909@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 3.992v-8.156l4.623 4.164zm1.611 1.451l3.766 3.39c.281.253.719.253.999 0l3.767-3.39 6.273 5.429h-21.077l6.272-5.429zm1.612-1.451l-4.623-4.164h15.545l-4.623 4.164-3.15-2.837-3.149 2.837zm6.531.072l4.623-4.164v8.156l-4.623-3.992z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust/Marquee Section -->
+      <section class="marquee-section" aria-labelledby="marquee-label">
+        <hr class="divider" aria-hidden="true" />
+        <div class="marquee-inner">
+          <p id="marquee-label" class="marquee-label">Experienced at & Certified by:</p>
+          <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+              <div class="marquee-set">
+                <span class="marquee-item">White & Box Pvt Ltd</span>
+                <span class="marquee-item-dot">•</span>
+                <span class="marquee-item">Reccsar Pvt Ltd</span>
+                <span class="marquee-item-dot">•</span>
+                <span class="marquee-item">SRMIST Hackforge</span>
+                <span class="marquee-item-dot">•</span>
+                <span class="marquee-item">Google Drive Verified</span>
+                <span class="marquee-item-dot">•</span>
+              </div>
+              <div class="marquee-set">
+                <span class="marquee-item">White & Box Pvt Ltd</span>
+                <span class="marquee-item-dot">•</span>
+                <span class="marquee-item">Reccsar Pvt Ltd</span>
+                <span class="marquee-item-dot">•</span>
+                <span class="marquee-item">SRMIST Hackforge</span>
+                <span class="marquee-item-dot">•</span>
+                <span class="marquee-item">Google Drive Verified</span>
+                <span class="marquee-item-dot">•</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <hr class="divider" />
 
     <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-
-       <img src="aswin-profile.png" alt="Aswin Kumar" width="150" height="150">
-
-        <p>
-            Hello! My name is Aswin Kumar.
-            I am a passionate Full Stack Developer and currently learning
-            HTML, CSS, JavaScript, React, and Node.js.
-        </p>
-
-        <p>
-            My goal is to become a Software Developer and build useful web applications.
-        </p>
-
-        <hr>
+    <section class="home-section" id="about" aria-label="About">
+      <div class="section-layout">
+        <div class="section-label-wrap">
+          <h2 class="section-label">
+            <span>About</span>
+            <svg class="section-label-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M17.3172 14.1922L13.5672 17.9422C13.4499 18.0595 13.2909 18.1253 13.125 18.1253C12.9591 18.1253 12.8001 18.0595 12.6828 17.9422C12.5655 17.8249 12.4997 17.6659 12.4997 17.5C12.4997 17.3341 12.5655 17.1751 12.6828 17.0578L15.3664 14.375H5.625C5.45924 14.375 5.30027 14.3092 5.18306 14.1919C5.06585 14.0747 5 13.9158 5 13.75V2.5C5 2.33424 5.06585 2.17527 5.18306 2.05806C5.30027 1.94085 5.45924 1.875 5.625 1.875C5.79076 1.875 5.94973 1.94085 6.06694 2.05806C6.18415 2.17527 6.25 2.33424 6.25 2.5V13.125H15.3664L12.6828 10.4422C12.5655 10.3249 12.4997 10.1659 12.4997 10C12.4997 9.83415 12.5655 9.67509 12.6828 9.55781C12.8001 9.44054 12.9591 9.37465 13.125 9.37465C13.2909 9.37465 13.4499 9.44054 13.5672 9.55781L17.3172 13.3078C17.3753 13.3659 17.4214 13.4348 17.4528 13.5107C17.4843 13.5865 17.5005 13.6679 17.5005 13.75C17.5005 13.8321 17.4843 13.9135 17.4528 13.9893C17.4214 14.0652 17.3753 14.1341 17.3172 14.1922Z"
+                fill="currentColor"></path>
+            </svg>
+          </h2>
+        </div>
+        
+        <div class="section-content about-content">
+          <p>
+            Hello! My name is <strong>Aswin Kumar</strong>. I am a full-stack developer and CSE student who thrives on
+            translating complex architectural ideas into fluid, high-performance web products.
+          </p>
+          <p>
+            With a solid foundation in computer science from Tamil Nadu, India, I enjoy bridging the gap between how
+            systems function on the backend and how they are experienced by users.
+          </p>
+        </div>
+      </div>
     </section>
+
+    <hr class="divider" />
 
     <!-- Skills Section -->
-    <section id="skills">
-    <h2 class="section-title">Skills</h2>
-
-    <div class="skills-grid">
-
-        <!-- HTML -->
-        <div class="skill-card">
-            <h3>🌐 HTML</h3>
-            <p>Structure and semantic web development.</p>
-
-            <a href="https://drive.google.com/file/d/1YhrZiS7pVvvW0UEHcpinz-oZULMQ7P-d/view?usp=drive_link"
-               target="_blank"
-               class="certificate-btn">
-               View Certificate
-            </a>
+    <section class="home-section" id="skills" aria-label="Skills">
+      <div class="section-layout">
+        <div class="section-label-wrap">
+          <h2 class="section-label">
+            <span>Skills</span>
+            <svg class="section-label-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M17.3172 14.1922L13.5672 17.9422C13.4499 18.0595 13.2909 18.1253 13.125 18.1253C12.9591 18.1253 12.8001 18.0595 12.6828 17.9422C12.5655 17.8249 12.4997 17.6659 12.4997 17.5C12.4997 17.3341 12.5655 17.1751 12.6828 17.0578L15.3664 14.375H5.625C5.45924 14.375 5.30027 14.3092 5.18306 14.1919C5.06585 14.0747 5 13.9158 5 13.75V2.5C5 2.33424 5.06585 2.17527 5.18306 2.05806C5.30027 1.94085 5.45924 1.875 5.625 1.875C5.79076 1.875 5.94973 1.94085 6.06694 2.05806C6.18415 2.17527 6.25 2.33424 6.25 2.5V13.125H15.3664L12.6828 10.4422C12.5655 10.3249 12.4997 10.1659 12.4997 10C12.4997 9.83415 12.5655 9.67509 12.6828 9.55781C12.8001 9.44054 12.9591 9.37465 13.125 9.37465C13.2909 9.37465 13.4499 9.44054 13.5672 9.55781L17.3172 13.3078C17.3753 13.3659 17.4214 13.4348 17.4528 13.5107C17.4843 13.5865 17.5005 13.6679 17.5005 13.75C17.5005 13.8321 17.4843 13.9135 17.4528 13.9893C17.4214 14.0652 17.3753 14.1341 17.3172 14.1922Z"
+                fill="currentColor"></path>
+            </svg>
+          </h2>
         </div>
+        
+        <div class="section-content skills-content">
 
-        <!-- CSS -->
-        <div class="skill-card">
-            <h3>🎨 CSS</h3>
-            <p>Responsive layouts and modern UI design.</p>
-
-            <a href="https://drive.google.com/file/d/1xGN4D2Ge1bqBZGbBJyWS6xkclJzxhVOW/view?usp=drive_link"
-               target="_blank"
-               class="certificate-btn">
-               View Certificate
-            </a>
-        </div>
-
-        <!-- JavaScript -->
-        <div class="skill-card">
-            <h3>⚡ JavaScript</h3>
-            <p>Interactive web applications and DOM manipulation.</p>
-
-            <a href="https://drive.google.com/file/d/1bzNw05kTwBsIBi9kJmS3Vsatc5nUupYs/view?usp=drive_link"
-               target="_blank"
-               class="certificate-btn">
-               View Certificate
-            </a>
-        </div>
-
-        <!-- React -->
-        <div class="skill-card">
-            <h3>⚛️ React</h3>
-            <p>Currently Learning...</p>
-
-            <span class="learning-badge">In Progress</span>
-        </div>
-
-        <!-- Node.js -->
-        <div class="skill-card">
-            <h3>🟢 Node.js</h3>
-            <p>Currently Learning...</p>
-
-            <span class="learning-badge">In Progress</span>
-        </div>
-
-    </div>
-</section>
-
-    <!-- Projects Section -->
-<section id="projects">
-
-    <h2 class="section-title">Projects</h2>
-
-    <div class="projects-grid">
-
-        <!-- Project 1 -->
-
-        <div class="project-card">
-            <div class="project-content">
-
-                <h3>🏋️ FitFusion</h3>
-
-                <p>
-                    A full-stack MERN fitness platform featuring personalized workout plans,
-                    nutrition tracking with 3,800+ food items, analytics dashboard,
-                    and a modern glassmorphism UI.
-                </p>
-
-                <p>
-                    <strong>Tech:</strong>
-                    React.js, Vite, Node.js, Express.js, MongoDB
-                </p>
-
-                <span class="tech">React</span>
-                <span class="tech">Node.js</span>
-                <span class="tech">MongoDB</span>
-                <span class="tech">Express</span>
-
-                <br><br>
-
-                <a href="https://lnkd.in/gMYNRCxB"
-                target="_blank"
-                class="btn">
-                GitHub
-                </a>
-
-                <a href="https://lnkd.in/gEbqN6fc"
-                target="_blank"
-                class="btn"> 
-                Live Demo
-                </a>
-
-                <p><strong>Type:</strong> Solo Project</p>
-
+          
+          <div class="skills-grid">
+            <div class="skills-card">
+              <h3 class="skills-category-title">Languages</h3>
+              <ul class="skills-list">
+                <li>Java</li>
+                <li>JavaScript (ES6+)</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
             </div>
-        </div>
-
-        <!-- Project 2 -->
-
-        <div class="project-card">
-            <div class="project-content">
-                <br>
-
-                <h3>🌦 Tamil Nadu Weather App</h3>
-
-                <p>
-                    Weather application providing real-time weather updates for all
-                    Tamil Nadu districts with district search and dynamic UI.
-                </p>
-
-                <p>
-                    <strong>Tech:</strong>
-                    HTML, CSS, JavaScript, Weather API
-                </p>
-
-                <span class="tech">HTML</span>
-                <span class="tech">CSS</span>
-                <span class="tech">JavaScript</span>
-
-                <br><br>
-
-                <a href=" https://lnkd.in/gRRjfBQx"
-                target="_blank"
-                class="btn">
-                GitHub
-                </a>
-
-                <a href=" https://lnkd.in/ghrAgp_h"
-                target="_blank"
-                class="btn">
-                Live Demo
-                </a>
-
-                <p><strong>Type:</strong> Solo Project</p>
-
+            
+            <div class="skills-card">
+              <h3 class="skills-category-title">Frontend</h3>
+              <ul class="skills-list">
+                <li>React.js</li>
+                <li>DOM Manipulation</li>
+                <li>Responsive Design</li>
+                <li>Vanilla CSS</li>
+              </ul>
             </div>
-        </div>
-
-        <!-- Project 3 -->
-
-        <div class="project-card">
-            <div class="project-content">
-
-                <h3>🚌 Smart Bus Tracking System</h3>
-
-                <p>
-                    A smart bus tracking solution that combines bus location,
-                    student location, ETA prediction, stop tracking,
-                    and notification alerts.
-                </p>
-
-                <p>
-                    <strong>Status:</strong> Currently Under Development
-                </p>
-
-                <span class="learning-badge">
-                    Team Project
-                </span>
-
+            
+            <div class="skills-card">
+              <h3 class="skills-category-title">Backend & DB</h3>
+              <ul class="skills-list">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>RESTful APIs</li>
+              </ul>
             </div>
+            
+            <div class="skills-card">
+              <h3 class="skills-category-title">Tools & Clouds</h3>
+              <ul class="skills-list">
+                <li>Git & GitHub</li>
+                <li>VS Code</li>
+                <li>Vercel</li>
+                <li>Netlify</li>
+              </ul>
+            </div>
+          </div>
         </div>
-
-    </div>
-
-</section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <p>Email: aswinkumar170909@gmail.com </p>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/Aswin800" target="_blank">
-                github.com/Aswin800
-            </a>
-        </p>
-
-        <p>
-           <p>
-    LinkedIn:
-    <a href="https://www.linkedin.com/in/aswinkumar1701" target="_blank">
-        linkedin.com/in/aswinkumar1701
-    </a>
-</p>
-
-        <hr>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Aswin Kumar. All Rights Reserved.</p>
-    </footer>
+    <hr class="divider" />
 
+    <!-- Selected Works Section -->
+    <section class="home-section" id="work" aria-label="Selected works">
+      <div class="section-layout">
+        <div class="section-label-wrap">
+          <h2 class="section-label">
+            <span>Selected Works</span>
+            <svg class="section-label-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M17.3172 14.1922L13.5672 17.9422C13.4499 18.0595 13.2909 18.1253 13.125 18.1253C12.9591 18.1253 12.8001 18.0595 12.6828 17.9422C12.5655 17.8249 12.4997 17.6659 12.4997 17.5C12.4997 17.3341 12.5655 17.1751 12.6828 17.0578L15.3664 14.375H5.625C5.45924 14.375 5.30027 14.3092 5.18306 14.1919C5.06585 14.0747 5 13.9158 5 13.75V2.5C5 2.33424 5.06585 2.17527 5.18306 2.05806C5.30027 1.94085 5.45924 1.875 5.625 1.875C5.79076 1.875 5.94973 1.94085 6.06694 2.05806C6.18415 2.17527 6.25 2.33424 6.25 2.5V13.125H15.3664L12.6828 10.4422C12.5655 10.3249 12.4997 10.1659 12.4997 10C12.4997 9.83415 12.5655 9.67509 12.6828 9.55781C12.8001 9.44054 12.9591 9.37465 13.125 9.37465C13.2909 9.37465 13.4499 9.44054 13.5672 9.55781L17.3172 13.3078C17.3753 13.3659 17.4214 13.4348 17.4528 13.5107C17.4843 13.5865 17.5005 13.6679 17.5005 13.75C17.5005 13.8321 17.4843 13.9135 17.4528 13.9893C17.4214 14.0652 17.3753 14.1341 17.3172 14.1922Z"
+                fill="currentColor"></path>
+            </svg>
+          </h2>
+        </div>
+        
+        <div class="section-content work-content">
+
+          
+          <div class="project-cards-grid">
+            
+            <!-- Project 1: FitFusion -->
+            <div class="project-card-premium">
+              <div class="project-card-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" viewBox="0 0 256 256" class="project-folder-icon">
+                  <path d="M245,110.64A16,16,0,0,0,232,104H216V88a16,16,0,0,0-16-16H130.67L102.94,51.2a16.14,16.14,0,0,0-9.6-3.2H40A16,16,0,0,0,24,64V208h0a8,8,0,0,0,8,8H211.1a8,8,0,0,0,7.59-5.47l28.49-85.47A16.05,16.05,0,0,0,245,110.64Z" />
+                </svg>
+                <div class="project-card-links">
+                  <a href="https://lnkd.in/gMYNRCxB" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="project-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                  </a>
+                  <a href="https://lnkd.in/gEbqN6fc" target="_blank" rel="noopener noreferrer" aria-label="Live Demo" class="project-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                      <path d="M224,104a8,8,0,0,1-16,0V59.31l-98.34,98.35a8,8,0,0,1-11.32-11.32L196.69,48H152a8,8,0,0,1,0-16h72a8,8,0,0,1,8,8Zm-24,40a8,8,0,0,0-8,8v56H48V80h56a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H192a8,8,0,0,0,8-8V152A8,8,0,0,0,200,144Z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-card-title">FitFusion</h3>
+              <span class="project-card-subtitle">PRODUCT • MERN STACK • 2026</span>
+              <p class="project-card-description">
+                Designed and built a full-stack MERN fitness ecosystem containing customized workout plans, nutritional mapping with an expansive 3,800+ food database, dynamic analytics tracker, and a sleek glassmorphism UI.
+              </p>
+              <div class="project-image-wrapper">
+                <img src="fitfusion.png" alt="FitFusion Preview" class="project-card-image" loading="lazy">
+              </div>
+              <ul class="project-card-tech">
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>CSS Grid/Flexbox</li>
+              </ul>
+            </div>
+            
+            <!-- Project 2: TN Weather App -->
+            <div class="project-card-premium">
+              <div class="project-card-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" viewBox="0 0 256 256" class="project-folder-icon">
+                  <path d="M245,110.64A16,16,0,0,0,232,104H216V88a16,16,0,0,0-16-16H130.67L102.94,51.2a16.14,16.14,0,0,0-9.6-3.2H40A16,16,0,0,0,24,64V208h0a8,8,0,0,0,8,8H211.1a8,8,0,0,0,7.59-5.47l28.49-85.47A16.05,16.05,0,0,0,245,110.64Z" />
+                </svg>
+                <div class="project-card-links">
+                  <a href="https://lnkd.in/gRRjfBQx" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="project-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                  </a>
+                  <a href="https://lnkd.in/ghrAgp_h" target="_blank" rel="noopener noreferrer" aria-label="Live Demo" class="project-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                      <path d="M224,104a8,8,0,0,1-16,0V59.31l-98.34,98.35a8,8,0,0,1-11.32-11.32L196.69,48H152a8,8,0,0,1,0-16h72a8,8,0,0,1,8,8Zm-24,40a8,8,0,0,0-8,8v56H48V80h56a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H192a8,8,0,0,0,8-8V152A8,8,0,0,0,200,144Z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-card-title">TN Weather App</h3>
+              <span class="project-card-subtitle">PRODUCT • WEATHER API • 2025</span>
+              <p class="project-card-description">
+                An interactive weather application providing real-time, localized meteorological metrics for all Tamil Nadu districts. Features custom weather search queries, smooth transition layouts, and dynamic theme shifts.
+              </p>
+              <div class="project-image-wrapper">
+                <img src="weather.png" alt="TN Weather App Preview" class="project-card-image" loading="lazy">
+              </div>
+              <ul class="project-card-tech">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JS</li>
+                <li>OpenWeather API</li>
+              </ul>
+            </div>
+            
+            <!-- Project 3: Smart Bus Tracking -->
+            <div class="project-card-premium">
+              <div class="project-card-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" viewBox="0 0 256 256" class="project-folder-icon">
+                  <path d="M245,110.64A16,16,0,0,0,232,104H216V88a16,16,0,0,0-16-16H130.67L102.94,51.2a16.14,16.14,0,0,0-9.6-3.2H40A16,16,0,0,0,24,64V208h0a8,8,0,0,0,8,8H211.1a8,8,0,0,0,7.59-5.47l28.49-85.47A16.05,16.05,0,0,0,245,110.64Z" />
+                </svg>
+                <div class="project-card-links">
+                  <span class="status-note">Currently Processing</span>
+                </div>
+              </div>
+              <h3 class="project-card-title">Smart Bus Tracking</h3>
+              <span class="project-card-subtitle">IOT & FULL-STACK • TEAM PROJECT • 2026</span>
+              <p class="project-card-description">
+                A comprehensive system architected to unify bus coordinates, student boarding schedules, ETA indicators, destination logs, and instant notifications. Contributing to the front-end layout pipelines and database structures.
+              </p>
+              <div class="project-image-wrapper">
+                <img src="bus-tracking.jpg" alt="Smart Bus Tracking Preview" class="project-card-image" loading="lazy">
+              </div>
+              <ul class="project-card-tech">
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+                <li>WebSockets</li>
+                <li>Location Services</li>
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Experience Section -->
+    <section class="home-section" id="experience" aria-label="Experience">
+      <div class="section-layout">
+        <div class="section-label-wrap">
+          <h2 class="section-label">
+            <span>Experience</span>
+            <svg class="section-label-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M17.3172 14.1922L13.5672 17.9422C13.4499 18.0595 13.2909 18.1253 13.125 18.1253C12.9591 18.1253 12.8001 18.0595 12.6828 17.9422C12.5655 17.8249 12.4997 17.6659 12.4997 17.5C12.4997 17.3341 12.5655 17.1751 12.6828 17.0578L15.3664 14.375H5.625C5.45924 14.375 5.30027 14.3092 5.18306 14.1919C5.06585 14.0747 5 13.9158 5 13.75V2.5C5 2.33424 5.06585 2.17527 5.18306 2.05806C5.30027 1.94085 5.45924 1.875 5.625 1.875C5.79076 1.875 5.94973 1.94085 6.06694 2.05806C6.18415 2.17527 6.25 2.33424 6.25 2.5V13.125H15.3664L12.6828 10.4422C12.5655 10.3249 12.4997 10.1659 12.4997 10C12.4997 9.83415 12.5655 9.67509 12.6828 9.55781C12.8001 9.44054 12.9591 9.37465 13.125 9.37465C13.2909 9.37465 13.4499 9.44054 13.5672 9.55781L17.3172 13.3078C17.3753 13.3659 17.4214 13.4348 17.4528 13.5107C17.4843 13.5865 17.5005 13.6679 17.5005 13.75C17.5005 13.8321 17.4843 13.9135 17.4528 13.9893C17.4214 14.0652 17.3753 14.1341 17.3172 14.1922Z"
+                fill="currentColor"></path>
+            </svg>
+          </h2>
+        </div>
+        
+        <div class="section-content experience-content">
+
+          
+          <div class="experience-timeline">
+            
+            <div class="experience-timeline-item">
+              <div class="experience-timeline-dot"></div>
+              <div class="experience-header">
+                <div class="experience-role-group">
+                  <span class="experience-role">Full Stack Developer Intern (Ongoing)</span>
+                  <span class="experience-company">@ White and Box Pvt Ltd, Bengaluru</span>
+                </div>
+                <span class="experience-date">June 2026 - July 2026</span>
+              </div>
+              <ul class="experience-bullets">
+                <li>Actively working on building scalable full-stack web architectures and responsive interfaces using modern frameworks.</li>
+                <li>Collaborating on module engineering, data pipelines, and implementing secure API structures within an agile sprint.</li>
+              </ul>
+            </div>
+            
+            <div class="experience-timeline-item">
+              <div class="experience-timeline-dot"></div>
+              <div class="experience-header">
+                <div class="experience-role-group">
+                  <span class="experience-role">Full Stack Developer Intern</span>
+                  <span class="experience-company">@ Reccsar Pvt Limited</span>
+                </div>
+                <span class="experience-date">Jul 2025 - Aug 2025</span>
+              </div>
+              <ul class="experience-bullets">
+                <li>Developed and deployed full-stack web application features using React.js, Node.js, Express.js, and MongoDB in an Agile development environment.</li>
+                <li>Designed and integrated RESTful APIs, implemented secure JWT-based authentication modules, and coordinated version control flows utilizing Git/GitHub.</li>
+              </ul>
+            </div>
+            
+            <div class="experience-timeline-item">
+              <div class="experience-timeline-dot"></div>
+              <div class="experience-header">
+                <div class="experience-role-group">
+                  <span class="experience-role">Hackathon Competitor</span>
+                  <span class="experience-company">@ HACKFORGE '26 (SRMIST Vadapalani)</span>
+                </div>
+                <span class="experience-date">2026</span>
+              </div>
+              <ul class="experience-bullets">
+                <li>Conceptualized, developed, and deployed a functional full-stack web application within an intensive 24-hour sprint using React.js and Node.js.</li>
+                <li>Practiced high-speed rapid prototyping, real-time team communication architectures, and end-to-end deadline management under competitive conditions.</li>
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Certifications Section -->
+    <section class="home-section" id="certifications" aria-label="Certifications">
+      <div class="section-layout">
+        <div class="section-label-wrap">
+          <h2 class="section-label">
+            <span>Certifications</span>
+            <svg class="section-label-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M17.3172 14.1922L13.5672 17.9422C13.4499 18.0595 13.2909 18.1253 13.125 18.1253C12.9591 18.1253 12.8001 18.0595 12.6828 17.9422C12.5655 17.8249 12.4997 17.6659 12.4997 17.5C12.4997 17.3341 12.5655 17.1751 12.6828 17.0578L15.3664 14.375H5.625C5.45924 14.375 5.30027 14.3092 5.18306 14.1919C5.06585 14.0747 5 13.9158 5 13.75V2.5C5 2.33424 5.06585 2.17527 5.18306 2.05806C5.30027 1.94085 5.45924 1.875 5.625 1.875C5.79076 1.875 5.94973 1.94085 6.06694 2.05806C6.18415 2.17527 6.25 2.33424 6.25 2.5V13.125H15.3664L12.6828 10.4422C12.5655 10.3249 12.4997 10.1659 12.4997 10C12.4997 9.83415 12.5655 9.67509 12.6828 9.55781C12.8001 9.44054 12.9591 9.37465 13.125 9.37465C13.2909 9.37465 13.4499 9.44054 13.5672 9.55781L17.3172 13.3078C17.3753 13.3659 17.4214 13.4348 17.4528 13.5107C17.4843 13.5865 17.5005 13.6679 17.5005 13.75C17.5005 13.8321 17.4843 13.9135 17.4528 13.9893C17.4214 14.0652 17.3753 14.1341 17.3172 14.1922Z"
+                fill="currentColor"></path>
+            </svg>
+          </h2>
+        </div>
+
+        <div class="section-content certifications-content">
+
+          
+          <div class="certifications-grid">
+            
+            <div class="certification-card">
+              <div class="certification-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 256 256" class="certification-icon">
+                  <path d="M128,24A72,72,0,0,0,64,136c0,11.3,3.75,21.57,9.75,30l-22.3,44.6a8,8,0,0,0,7.15,11.6h50.36L128,240l19.04-17.8H197.4a8,8,0,0,0,7.15-11.6l-22.3-44.6c6-8.43,9.75-18.7,9.75-30A72,72,0,0,0,128,24Z" fill="#c67443" opacity="0.15"/>
+                  <path d="M128,16a80,80,0,0,0-72.3,114.28L32.22,177.3A16,16,0,0,0,46.54,200H90.87l26.69,25a16,16,0,0,0,20.88,0l26.69-25h44.33a16,16,0,0,0,14.32-22.7l-23.48-47A80,80,0,0,0,128,16Zm62.24,151.78a8,8,0,0,0,.61,7.24L213.25,220H171a8,8,0,0,0-5.84,2.54L148,240.23,129.84,222.9a8,8,0,0,0-5.46-2.1L82.16,220H42.75l22.42-44.83a8,8,0,0,0,.61-7.24A64,64,0,1,1,190.24,167.78Z" fill="#c67443"/>
+                </svg>
+              </div>
+              <h3 class="certification-title">
+                <a href="https://drive.google.com/file/d/1bzNw05kTwBsIBi9kJmS3Vsatc5nUupYs/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                  JavaScript Asynchronous & DOM Operations
+                </a>
+              </h3>
+              <span class="certification-subtitle">GOOGLE DRIVE VERIFIED</span>
+              <p class="certification-description">
+                Validated core runtime mechanics, dynamic DOM tree mutations, async fetch interfaces, and local storage state controls.
+              </p>
+            </div>
+            
+            <div class="certification-card">
+              <div class="certification-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 256 256" class="certification-icon">
+                  <path d="M208,80v48c0,56.88-51.52,90.43-75.7,102.32a9.6,9.6,0,0,1-8.6,0C99.52,218.43,48,184.88,48,128V80a8,8,0,0,1,5.65-7.66l72-24a8.16,8.16,0,0,1,4.7,0l72,24A8,8,0,0,1,208,80Z" fill="#c67443" opacity="0.15"/>
+                  <path d="M208,72H136.65l-72-24a8,8,0,0,0-5.3,0l-72,24A8,8,0,0,0,48,80v48c0,61.16,55.15,96.65,79.52,108.61a15.82,15.82,0,0,0,14.96,0C167,224.65,222.15,189.16,222.15,128V80A8,8,0,0,0,208,72Zm-1.85,56c0,50.15-45.69,80.12-68.15,91.13a1.73,1.73,0,0,1-.8-.3C114.69,208.12,69,178.15,69,128V86.72l59-19.67,59,19.67Z" fill="#c67443"/>
+                </svg>
+              </div>
+              <h3 class="certification-title">
+                <a href="https://drive.google.com/file/d/1xGN4D2Ge1bqBZGbBJyWS6xkclJzxhVOW/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                  CSS Responsive Layouts & Design
+                </a>
+              </h3>
+              <span class="certification-subtitle">GOOGLE DRIVE VERIFIED</span>
+              <p class="certification-description">
+                Validated deep styling architectures, containing flexbox, grids, media queries, UI state selectors, and high-performance smooth animations.
+              </p>
+            </div>
+            
+            <div class="certification-card">
+              <div class="certification-icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 256 256" class="certification-icon">
+                  <path d="M128,24a88,88,0,1,0,88,88A88.1,88.1,0,0,0,128,24Zm36,104H136v40a8,8,0,0,1-16,0V128H92a8,8,0,0,1,0-16h28V72a8,8,0,0,1,16,0v40h28a8,8,0,0,1,0,16Z" fill="#c67443" opacity="0.15"/>
+                  <path d="M128,16a96,96,0,1,0,96,96A96.11,96.11,0,0,0,128,16Zm0,176a80,80,0,1,1,80-80A80.09,80.09,0,0,1,128,192Zm40-88H136V72a8,8,0,0,0-16,0v32H88a8,8,0,0,0,0,16h32v32a8,8,0,0,0,16,0V120h32a8,8,0,0,0,0-16Z" fill="#c67443"/>
+                </svg>
+              </div>
+              <h3 class="certification-title">
+                <a href="https://drive.google.com/file/d/1YhrZiS7pVvvW0UEHcpinz-oZULMQ7P-d/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                  HTML Structure & Semantics
+                </a>
+              </h3>
+              <span class="certification-subtitle">GOOGLE DRIVE VERIFIED</span>
+              <p class="certification-description">
+                Validated fundamentals of semantic document trees, accessible structures, and standard markup declarations for modern web layouts.
+              </p>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Contact Section -->
+    <section class="home-section" id="contact" aria-label="Contact">
+      <div class="section-layout">
+        <div class="section-label-wrap">
+          <h2 class="section-label">
+            <span>Contact</span>
+            <svg class="section-label-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M17.3172 14.1922L13.5672 17.9422C13.4499 18.0595 13.2909 18.1253 13.125 18.1253C12.9591 18.1253 12.8001 18.0595 12.6828 17.9422C12.5655 17.8249 12.4997 17.6659 12.4997 17.5C12.4997 17.3341 12.5655 17.1751 12.6828 17.0578L15.3664 14.375H5.625C5.45924 14.375 5.30027 14.3092 5.18306 14.1919C5.06585 14.0747 5 13.9158 5 13.75V2.5C5 2.33424 5.06585 2.17527 5.18306 2.05806C5.30027 1.94085 5.45924 1.875 5.625 1.875C5.79076 1.875 5.94973 1.94085 6.06694 2.05806C6.18415 2.17527 6.25 2.33424 6.25 2.5V13.125H15.3664L12.6828 10.4422C12.5655 10.3249 12.4997 10.1659 12.4997 10C12.4997 9.83415 12.5655 9.67509 12.6828 9.55781C12.8001 9.44054 12.9591 9.37465 13.125 9.37465C13.2909 9.37465 13.4499 9.44054 13.5672 9.55781L17.3172 13.3078C17.3753 13.3659 17.4214 13.4348 17.4528 13.5107C17.4843 13.5865 17.5005 13.6679 17.5005 13.75C17.5005 13.8321 17.4843 13.9135 17.4528 13.9893C17.4214 14.0652 17.3753 14.1341 17.3172 14.1922Z"
+                fill="currentColor"></path>
+            </svg>
+          </h2>
+        </div>
+
+        <div class="section-content contact-content">
+          <p class="contact-blurb">
+            Open to Full-Stack Developer internships and collaborative roles. If you have an exciting challenge or would
+            like to partner up, let's talk!
+          </p>
+          <div class="contact-actions">
+            <button type="button" id="copyEmailBtn" class="btn-copy-email" aria-label="Copy Aswin's email address to clipboard">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 256 256"
+                aria-hidden="true" class="email-icon">
+                <path
+                  d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z">
+                </path>
+              </svg>
+              <span id="copyEmailBtnText">Copy email</span>
+            </button>
+            <a href="mailto:aswinkumar170909@gmail.com" target="_blank" rel="noopener noreferrer" class="btn-mailto-link">Send email ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <hr class="divider" />
+    <div class="footer-inner">
+      <div class="footer-row">
+        <div class="footer-meta">
+          <p>© Aswin Kumar 2026</p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-nav-col">
+            <h3 class="footer-col-title">Navigate</h3>
+            <ul class="footer-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#work">Work</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#certifications">Certifications</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h3 class="footer-col-title">Connect</h3>
+            <ul class="footer-links">
+              <li><a href="https://github.com/Aswin800" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/aswinkumar1701" target="_blank"
+                  rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="mailto:aswinkumar170909@gmail.com" target="_blank" rel="noopener noreferrer">Email</a></li>
+            </ul>
+          </div>
+        </div>   
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chatbot Widget (Antigravity AI) -->
+  <div class="chat-widget">
+    <button id="chatBubble" class="chat-bubble" title="Chat with Aswin's AI Assistant" aria-label="Open chat">
+      💬
+    </button>
+    <div id="chatWindow" class="chat-window" role="dialog" aria-label="Aswin's AI Assistant" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">AG</div>
+          <div class="chat-title-wrapper">
+            <span class="chat-title-text">Antigravity AI</span>
+            <span class="chat-status">Aswin's Assistant</span>
+          </div>
+        </div>
+        <button id="chatCloseBtn" class="chat-close-btn" aria-label="Close chat">&times;</button>
+      </div>
+      <div id="chatMessages" class="chat-messages">
+        <!-- Messages are rendered dynamically by JS -->
+      </div>
+      <div id="chatSuggestions" class="chat-suggestions">
+        <!-- Suggestion chips are rendered dynamically by JS -->
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" class="chat-input" placeholder="Ask about Aswin's skills, projects...">
+        <button id="chatSendBtn" class="chat-send-btn" aria-label="Send message">➔</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
